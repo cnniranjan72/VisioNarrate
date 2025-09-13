@@ -1,0 +1,4 @@
+# Here are your Instructions
+
+AI-Powered Collaborative Storytelling Platform for the Visually Impaired: 
+To design an AI-enhanced multi-sensory storytelling platform that enables visually impaired users to co-create immersive stories through spoken or braille inputs. The platform generates richly descriptive audio narratives supported by tactile feedback through wearables to enhance engagement. A key feature includes an intelligent interactive assistant that can answer user questions or clarify doubts in real time during story narration, providing a personalized and uninterrupted learning and entertainment experience. This project confronts challenges in natural language understanding, adaptive story generation, accessibility compliance, and seamless integration of interactive support.
