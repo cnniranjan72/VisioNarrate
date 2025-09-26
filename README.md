@@ -17,7 +17,7 @@ It is designed to make storytelling **accessible, interactive, and engaging** fo
 
 ## 🗂️ Project Structure
 
-```
+``` 
 VISIONARRATE/
 │
 ├── backend/ # FastAPI backend
@@ -151,8 +151,3 @@ This project is licensed under the MIT License — feel free to use and modify.
 Niranjan CN
 
 🚀 Passionate about AI + Accessibility
-
-
-
-
-
